@@ -1,0 +1,37 @@
+{
+  "games": [
+    {
+      "title": "Assetto Corsa (My Drift Setup)",
+      "appids": ["244210"],
+      "exes": ["acs.exe"],
+      "keywords": ["assetto corsa"],
+      "archetype": "racing",
+      "color": "#ec4899",
+      "needs_x360": true,
+      "subtitle": "Мой дрифт-пресет: мягкий ABS тормоз + плавный газ"
+    },
+    {
+      "title": "Escape from Tarkov (Custom Trigger)",
+      "appids": [],
+      "exes": ["escapefromtarkov.exe"],
+      "keywords": ["escape from tarkov", "tarkov"],
+      "l2_mode": "Feedback",
+      "l2_params": [2, 6],
+      "r2_mode": "Weapon",
+      "r2_params": [2, 6, 8],
+      "color": "#eab308",
+      "controls": "L2: Тяжёлый прицел • R2: Жёсткий военный спуск",
+      "subtitle": "Пользовательский хардкор-пресет для EFT"
+    },
+    {
+      "title": "My Indie / Pirated Game",
+      "appids": [],
+      "exes": ["mygame.exe"],
+      "keywords": ["my indie game"],
+      "archetype": "ps_web",
+      "color": "#38bdf8",
+      "is_ps_native": false,
+      "needs_x360": false
+    }
+  ]
+}

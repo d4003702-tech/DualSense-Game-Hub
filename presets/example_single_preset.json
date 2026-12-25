@@ -1,0 +1,25 @@
+{
+  "led": [0.22, 0.74, 0.97],
+  "emulatedController": 0,
+  "useRumbleFromEmulatedController": true,
+  "useLightbarFromEmulatedController": false,
+  "uiSelectedSonyTriggerMode": [
+    "Feedback",
+    "Weapon"
+  ],
+  "currentSonyItem": [1, 2],
+  "uiTriggerFormat": [0, 0],
+  "uiParameters": [
+    [2, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [2, 6, 7, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "rumbleToAT": true,
+  "rumbleToAt_frequency": 20,
+  "rumbleToAt_intensity": 180,
+  "rumbleToAt_position": 2,
+  "rumbleToAt_swapTriggers": false,
+  "leftStickDeadzone": 4,
+  "rightStickDeadzone": 4,
+  "audioPassthrough": false,
+  "hapticIntensity": 0.75
+}
