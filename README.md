@@ -7,7 +7,7 @@
 [![Release](https://img.shields.io/github/v/release/d4003702-tech/DualSense-Game-Hub?style=for-the-badge&color=2ea043&label=Release)](https://github.com/d4003702-tech/DualSense-Game-Hub/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/d4003702-tech/DualSense-Game-Hub/total?style=for-the-badge&color=8957e5&label=Downloads)](https://github.com/d4003702-tech/DualSense-Game-Hub/releases/latest)
 
-![PS5 Main Carousel](screenshots/carousel_1080p.png)
+![DualSense Game Hub PS5 Demo](screenshots/demo_ps5_hub.gif)
 
 | 3D-заставка DualSense при запуске | 3D-тест курков L2/R2, гироскопа и дрифта |
 | :---: | :---: |
